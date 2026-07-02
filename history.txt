@@ -1,0 +1,41 @@
+c3493f6 Added .gitignore to Notion clone history
+c1b2422 Added AGENTS.md to Notion clone history
+c14f7a7 Added CLAUDE.md to Notion clone history
+daa7d5a Added components.json to Notion clone history
+1473b96 Added eslint.config.mjs to Notion clone history
+e2a3eb1 Added next.config.ts to Notion clone history
+7cd474d Added package-lock.json to Notion clone history
+56d5f83 Added package.json to Notion clone history
+edc35ae Added postcss.config.mjs to Notion clone history
+b4b6383 Added README.md to Notion clone history
+033f23a Added tailwind.config.ts to Notion clone history
+492fd15 Added tsconfig.json to Notion clone history
+b7f4d67 Added globals.css to Notion clone history
+5223cef Added layout.tsx to Notion clone history
+c10df0a Added layout.tsx to Notion clone history
+9d776e6 Added page.tsx to Notion clone history
+9ba9ae9 Added footer.tsx to Notion clone history
+ccf3a56 Added heading.tsx to Notion clone history
+5c1f12b Added heroes.tsx to Notion clone history
+3faea85 Added logo.tsx to Notion clone history
+7eeb3ae Added navbar.tsx to Notion clone history
+6f9745c Added mode-toggle.tsx to Notion clone history
+f2d0cc8 Added theme-provider.tsx to Notion clone history
+7761c41 Added button.tsx to Notion clone history
+5d2a4c3 Added dropdown-menu.tsx to Notion clone history
+2b40a88 Added use-scroll-top.tsx to Notion clone history
+c03b4d5 Added utils.ts to Notion clone history
+99faefd Added document-dark.png to Notion clone history
+08c0063 Added documents.png to Notion clone history
+1ea2687 Added file.svg to Notion clone history
+0e4caf7 Added globe.svg to Notion clone history
+11e24dc Added logo-dark.svg to Notion clone history
+d6d5751 Added logo.svg to Notion clone history
+6a795f2 Added next.svg to Notion clone history
+be9ee5a Added reading-dark.png to Notion clone history
+45adbe0 Added reading.png to Notion clone history
+bb2275c Added vercel.svg to Notion clone history
+5d2587e Added window.svg to Notion clone history
+55dace9 Feat
+37963b0 fix bugs
+0e8200b fix
