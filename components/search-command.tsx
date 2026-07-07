@@ -34,7 +34,6 @@ export const SearchCommand  = () => {
     useEffect(() => {
         const down = (e: KeyboardEvent) => {
             if (e.key === "k" && (e.metaKey || e.ctrlKey)) {
-                console.log("Ctrl + K detected");
                 e.preventDefault();
                 toggle();
             }
@@ -54,7 +53,7 @@ export const SearchCommand  = () => {
     }
 
     return (
-        <CommandDialog open={isOpen} onOpenChange={onClose}>
+        <CommandDialog open={isOpen} onOpenChange={onClose} showCloseButton>
             <CommandInput 
                 placeholder={`Search ${user?.fullName}'s Notion...`}
              />
