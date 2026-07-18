@@ -5,8 +5,11 @@ A full-stack, Notion-style notes application built with Next.js and Convex. User
 **Live Demo:** [https://note-app-psi-blush.vercel.app/]
 
 Here is screenshot of this app 
-[View App Screenshot](https://github.com/user-attachments/assets/cc2cbd5a-f76b-48c6-9b20-c4bc83693380)
-[View App Screenshot](https://github.com/user-attachments/assets/77a8044f-245c-4323-b90e-7f10c0cd45ff)
+![App Screenshot](https://github.com/user-attachments/assets/7730aa3d-9f86-4da9-8da5-6d9fa3923337)
+
+![App Screenshot](https://github.com/user-attachments/assets/77a8044f-245c-4323-b90e-7f10c0cd45ff)
+
+
 ## Features
 
 - 🔐 **Authentication** — Secure sign-in and session management via Clerk
